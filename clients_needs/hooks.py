@@ -5,6 +5,19 @@ app_description = "App for Halfware Clients"
 app_email = "adelim0555@gmail.com"
 app_license = "mit"
 
+
+
+def get_data():
+    return [
+        {
+            "module_name": "Custom",
+            "color": "blue",
+            "icon": "octicon octicon-mail",
+            "type": "external-link",
+            "label": "Needs Form",
+            "link": "https://demo.halfware.info/fichier-des-besions/new"
+        }
+    ]
 # Apps
 # ------------------
 
@@ -25,9 +38,8 @@ app_license = "mit"
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/clients_needs/css/clients_needs.css"
+app_include_css = ["/assets/clients_needs/css/hw_projects.css"]
 # app_include_js = "/assets/clients_needs/js/clients_needs.js"
-
 # include js, css files in header of web template
 # web_include_css = "/assets/clients_needs/css/clients_needs.css"
 # web_include_js = "/assets/clients_needs/js/clients_needs.js"

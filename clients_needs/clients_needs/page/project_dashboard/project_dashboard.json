@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2026-04-21 06:26:56.291194",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-04-21 06:28:10.009615",
+ "modified_by": "Administrator",
+ "module": "Clients needs",
+ "name": "project-dashboard",
+ "owner": "Administrator",
+ "page_name": "project-dashboard",
+ "roles": [
+  {
+   "role": "Projects Manager"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Tableau de Bord Projets"
+}
